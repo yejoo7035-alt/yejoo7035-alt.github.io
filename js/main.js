@@ -3,12 +3,12 @@ const myIntroItems = [
     category: "전공",
     title: "국립군산대학교 컴퓨터정보공학과",
     html: `
-      <p class="major-desc">프로그래밍 기초부터 자료구조, 웹 프로그래밍, 논리회로 설계까지 소프트웨어와 컴퓨터 시스템의 핵심 원리를 학습하고 있습니다.</p>
+      <p class="major-desc">파이썬과 c언어등등 컴퓨터 언어와, 영어나 수학같은 기초 학문과 컴퓨터의 구조등을 배우고있습니다.</p>
       <div class="tag-list">
         <span class="hash-tag">#C언어_프로그래밍</span>
-        <span class="hash-tag">#Python_데이터분석</span>
+        <span class="hash-tag">#Python_프로그래밍</span>
         <span class="hash-tag">#HTML5_CSS3_JS</span>
-        <span class="hash-tag">#논리회로설계</span>
+        <span class="hash-tag">#컴퓨터 개론</span>
       </div>
     `
   },
@@ -104,7 +104,7 @@ const myIntroItems = [
         <div>
           <span class="badge-top badge-hobby">#축구 #팀워크 #체력관리</span>
           <h4 class="hobby-title">그라운드 위에서 함께 뛰며 에너지를 얻습니다</h4>
-          <p class="hobby-desc">코딩과 전공 공부로 지칠 때 팀원들과 함께 축구를 하며 스트레스를 해소합니다. 비가 오나 밤이 늦으나 함께 발을 맞추며 협동심과 끈기를 기르고 있습니다.</p>
+          <p class="hobby-desc"> 축구는 어릴적부터 해 온 취미이며 사실 저는 축구 말고도 운동들은 대부분 좋아합니다.</p>
         </div>
       </div>
     `
