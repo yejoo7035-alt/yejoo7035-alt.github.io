@@ -1,16 +1,475 @@
-html {
-  scroll-behavior: smooth;
-  font-family: 'Inter', 'Malgun Gothic', sans-serif;
+{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
 }
 
-/* 프로젝트 카드 호버 시 전체 오버레이 전환 효과 */
-.project-card .card-media-overlay {
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s ease;
+html {
+scroll-behavior: smooth;
+font-family: 'Inter', 'Malgun Gothic', sans-serif;
+}
+
+body {
+background-color: #f8fafc;
+color: #0f172a;
+line-height: 1.6;
+}
+
+/* 상단 내비게이션 */
+header {
+position: sticky;
+top: 0;
+z-index: 50;
+background-color: rgba(255, 255, 255, 0.92);
+backdrop-filter: blur(8px);
+border-bottom: 1px solid #e2e8f0;
+}
+
+nav {
+max-width: 900px;
+margin: 0 auto;
+padding: 16px 20px;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 16px;
+}
+
+.logo {
+font-size: 1.25rem;
+font-weight: 700;
+color: #2563eb;
+text-decoration: none;
+}
+
+.nav-links {
+display: flex;
+gap: 24px;
+}
+
+.nav-links a {
+color: #475569;
+text-decoration: none;
+font-weight: 500;
+font-size: 0.95rem;
+transition: color 0.2s;
+}
+
+.nav-links a:hover {
+color: #2563eb;
+}
+
+/* 메인 영역 */
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 36px 20px 64px;
+}
+
+section {
+padding: 40px 0;
+border-bottom: 1px solid #e2e8f0;
+}
+
+section:last-of-type {
+border-bottom: none;
+}
+
+.badge-top {
+display: inline-block;
+padding: 4px 12px;
+margin-bottom: 16px;
+font-size: 0.75rem;
+font-weight: 600;
+color: #1d4ed8;
+background-color: #eff6ff;
+border: 1px solid #bfdbfe;
+border-radius: 9999px;
+}
+
+.badge-hobby {
+background-color: #ecfdf5;
+color: #047857;
+border-color: #a7f3d0;
+}
+
+h1 {
+font-size: 2.2rem;
+font-weight: 700;
+color: #0f172a;
+margin-bottom: 8px;
+}
+
+.student-id {
+font-size: 1.05rem;
+font-weight: 600;
+color: #2563eb;
+margin-bottom: 16px;
+}
+
+.intro-desc {
+color: #475569;
+font-size: 1.05rem;
+max-width: 650px;
+}
+
+h2 {
+font-size: 1.5rem;
+font-weight: 700;
+color: #0f172a;
+margin-bottom: 6px;
+}
+
+.section-sub {
+font-size: 0.88rem;
+color: #64748b;
+margin-bottom: 20px;
+}
+
+.no-margin {
+margin-bottom: 0;
+}
+
+/* About Me 슬라이더 영역 */
+.story-header {
+display: flex;
+flex-wrap: wrap;
+align-items: flex-end;
+justify-content: space-between;
+gap: 16px;
+margin-bottom: 20px;
+}
+
+.tab-group {
+display: flex;
+gap: 6px;
+background-color: #f1f5f9;
+padding: 4px;
+border-radius: 12px;
+border: 1px solid #e2e8f0;
+}
+
+.intro-tab {
+padding: 6px 14px;
+font-size: 0.85rem;
+font-weight: 600;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+background: transparent;
+color: #475569;
+transition: all 0.2s;
+}
+
+.intro-tab.active {
+background-color: #ffffff;
+color: #2563eb;
+box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.story-card {
+background-color: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 16px;
+padding: 28px;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.story-card-top {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 12px;
+padding-bottom: 16px;
+margin-bottom: 18px;
+border-bottom: 1px solid #f1f5f9;
+}
+
+#intro-tag {
+padding: 4px 12px;
+border-radius: 8px;
+font-size: 0.78rem;
+font-weight: 600;
+background-color: #eff6ff;
+color: #1d4ed8;
+}
+
+.btn-group {
+display: flex;
+gap: 8px;
+}
+
+.btn-prev {
+padding: 6px 14px;
+font-size: 0.85rem;
+font-weight: 600;
+color: #334155;
+background-color: #f1f5f9;
+border: 1px solid #e2e8f0;
+border-radius: 10px;
+cursor: pointer;
+}
+
+.btn-prev:hover {
+background-color: #e2e8f0;
+}
+
+.btn-next {
+padding: 6px 14px;
+font-size: 0.85rem;
+font-weight: 600;
+color: #ffffff;
+background-color: #2563eb;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+}
+
+.btn-next:hover {
+background-color: #1d4ed8;
+}
+
+#intro-title {
+font-size: 1.2rem;
+font-weight: 700;
+margin-bottom: 12px;
+}
+
+.major-desc {
+color: #475569;
+}
+
+.tag-list {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+margin-top: 14px;
+}
+
+.hash-tag {
+padding: 4px 10px;
+background-color: #f1f5f9;
+color: #334155;
+font-size: 0.78rem;
+font-weight: 600;
+border-radius: 8px;
+border: 1px solid #e2e8f0;
+}
+
+/* 시간표 테이블 */
+.table-wrap {
+overflow-x: auto;
+border-radius: 12px;
+border: 1px solid #cbd5e1;
+margin-top: 10px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+text-align: center;
+font-size: 0.78rem;
+}
+
+th, td {
+border: 1px solid #e2e8f0;
+padding: 8px 4px;
+}
+
+th {
+background-color: #f1f5f9;
+color: #334155;
+font-weight: 700;
+}
+
+.time-col {
+background-color: #f8fafc;
+color: #64748b;
+font-weight: 600;
+width: 55px;
+}
+
+.sub-eng { background-color: #ffe4e6; color: #881337; }
+.sub-stat { background-color: #dbeafe; color: #1e3a8a; }
+.sub-write { background-color: #fef3c7; color: #78350f; }
+.sub-web { background-color: #ecfccb; color: #365314; }
+.sub-py { background-color: #ccfbf1; color: #134e4a; }
+.sub-c { background-color: #ffedd5; color: #7c2d12; }
+
+.sub-name { font-weight: 700; }
+.sub-room { font-size: 0.7rem; opacity: 0.85; margin-top: 2px; }
+
+/* 취미 카드 */
+.hobby-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 20px;
+align-items: center;
+}
+
+.hobby-img-box {
+border-radius: 12px;
+overflow: hidden;
+border: 1px solid #e2e8f0;
+aspect-ratio: 4 / 3;
+background-color: #0f172a;
+}
+
+.hobby-img-box img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+.hobby-title {
+font-size: 1.05rem;
+margin-bottom: 8px;
+}
+
+.hobby-desc {
+font-size: 0.92rem;
+color: #475569;
+}
+
+/* Projects 카드 그리드 */
+.projects-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 24px;
+}
+
+.project-card {
+position: relative;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+background-color: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 16px;
+padding: 24px;
+min-height: 240px;
+text-decoration: none;
+color: inherit;
+overflow: hidden;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.project-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+border-color: #2563eb;
+}
+
+.card-tag {
+display: inline-block;
+padding: 4px 10px;
+font-size: 0.75rem;
+font-weight: 600;
+color: #1d4ed8;
+background-color: #eff6ff;
+border-radius: 8px;
+margin-bottom: 12px;
+}
+
+.project-card h3 {
+font-size: 1.15rem;
+font-weight: 700;
+margin-bottom: 8px;
+color: #0f172a;
+}
+
+.project-card p {
+font-size: 0.9rem;
+color: #475569;
+}
+
+.card-footer {
+margin-top: 20px;
+padding-top: 12px;
+border-top: 1px solid #f1f5f9;
+display: flex;
+justify-content: space-between;
+font-size: 0.78rem;
+font-weight: 600;
+color: #2563eb;
+}
+
+/* 호버 시 나타나는 미디어 오버레이 */
+.card-media-overlay {
+position: absolute;
+inset: 0;
+z-index: 10;
+background-color: #0f172a;
+display: flex;
+flex-direction: column;
+opacity: 0;
+pointer-events: none;
+transition: opacity 0.3s ease;
 }
 
 .project-card.is-hovered .card-media-overlay,
 .project-card:hover .card-media-overlay {
-  opacity: 1;
+opacity: 1;
+}
+
+.card-media-overlay video,
+.card-media-overlay img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.overlay-bar {
+position: absolute;
+bottom: 0;
+left: 0;
+right: 0;
+padding: 6px 12px;
+background-color: rgba(37, 99, 235, 0.95);
+color: #ffffff;
+font-size: 0.75rem;
+font-weight: 600;
+display: flex;
+justify-content: space-between;
+}
+
+/* Contact */
+.contact-desc {
+color: #475569;
+}
+
+.contact-list {
+list-style: none;
+margin-top: 16px;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+.contact-list li {
+font-size: 0.95rem;
+color: #334155;
+}
+
+.contact-list a {
+color: #2563eb;
+text-decoration: none;
+font-weight: 500;
+}
+
+.contact-list a:hover {
+text-decoration: underline;
+}
+
+footer {
+background-color: #ffffff;
+border-top: 1px solid #e2e8f0;
+padding: 32px 20px;
+text-align: center;
+font-size: 0.85rem;
+color: #64748b;
 }
