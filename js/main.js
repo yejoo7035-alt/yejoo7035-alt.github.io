@@ -99,7 +99,7 @@ const myIntroItems = [
     html: `
       <div class="hobby-grid">
         <div class="hobby-img-box">
-          <img src="./assets/images/soccer.jpg" alt="야간 축구 팀 단체 사진">
+          <img src="./assets/images/soccer.jpg" alt="축구 사진">
         </div>
         <div>
           <span class="badge-top badge-hobby">#축구 #팀워크 #체력관리</span>
